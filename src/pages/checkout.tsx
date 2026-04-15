@@ -1,112 +1,384 @@
-import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
-import "../index.css"
-import Logo from "../assets/shared/desktop/logo.svg";
+import { useOutletContext, useNavigate } from "react-router-dom";
 
 interface CartItem {
-  id: string;
+  id: number;
   name: string;
   price: number;
   image: string;
   quantity: number;
 }
 
-const Checkout: React.FC = () => {
+const Checkout = () => {
+  const [cart] = useOutletContext<[CartItem[]]>();
   const navigate = useNavigate();
-  
-  const [cart] = useState<CartItem[]>(() => {
-    const savedCart = localStorage.getItem('audiophile-cart');
-    return savedCart ? JSON.parse(savedCart) : [];
-  });
 
+  const totalPrice = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0,
+  );
   const shipping = 50;
-  const totalAmount = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
-  const grandTotal = totalAmount + shipping;
+  const vat = Math.round(totalPrice * 0.2);
+  const grandTotal = totalPrice + shipping;
 
   return (
-    <div style={{ backgroundColor: '#f1f1f1', minHeight: '100vh' }}>
-      <header>
-        <img src={Logo} alt="logo" />
-        <nav className="nav-links">
-          <a onClick={() => navigate("/")} className="nav-btn">Home</a>
-          <a onClick={() => navigate("/headphones")} className="nav-btn">Headphones</a>
-          <a onClick={() => navigate("/speakers")} className="nav-btn">Speakers</a>
-          <a onClick={() => navigate("/earphones")} className="nav-btn">Earphones</a>
-        </nav>
-      </header>
+    <main style={{ backgroundColor: "#F1F1F1", padding: "80px 165px" }}>
+      <button
+        onClick={() => navigate(-1)}
+        style={{
+          background: "none",
+          border: "none",
+          cursor: "pointer",
+          opacity: 0.5,
+          marginBottom: "38px",
+          fontSize: "15px",
+        }}
+      >
+        Go Back
+      </button>
 
-      <main style={{ padding: '80px 165px', display: 'grid', gridTemplateColumns: '2fr 1fr', gap: '30px', alignItems: 'start' }}>
-        <section style={{ background: 'white', padding: '48px', borderRadius: '8px' }}>
-          <h1 style={{ marginBottom: '40px', color: 'black' }}>CHECKOUT</h1>
-          
-          <h3 style={{ color: '#D87D4A', fontSize: '13px', marginBottom: '16px', letterSpacing: '1px' }}>BILLING DETAILS</h3>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', marginBottom: '32px' }}>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '9px' }}>
-              <label style={{ fontWeight: 'bold', fontSize: '12px' }}>Name</label>
-              <input type="text" placeholder="Alex Ward" style={{ padding: '18px', borderRadius: '8px', border: '1px solid #cfcfcf', outlineColor: '#D87D4A' }} />
+      <div
+        className="checkout-grid"
+        style={{
+          display: "grid",
+          gridTemplateColumns: "2fr 1fr",
+          gap: "30px",
+          alignItems: "start",
+        }}
+      >
+        {/* Left Side: Checkout Form */}
+        <div
+          className="form-container"
+          style={{
+            backgroundColor: "#fff",
+            padding: "48px",
+            borderRadius: "8px",
+          }}
+        >
+          <h1
+            style={{
+              fontSize: "32px",
+              marginBottom: "40px",
+              letterSpacing: "1.1px",
+            }}
+          >
+            CHECKOUT
+          </h1>
+
+          {/* Billing Details */}
+          <h3
+            style={{
+              color: "#D87D4A",
+              fontSize: "13px",
+              marginBottom: "16px",
+              letterSpacing: "1px",
+            }}
+          >
+            BILLING DETAILS
+          </h3>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "1fr 1fr",
+              gap: "24px",
+              marginBottom: "53px",
+            }}
+          >
+            <div className="input-group">
+              <label
+                style={{
+                  display: "block",
+                  fontWeight: "bold",
+                  fontSize: "12px",
+                  marginBottom: "9px",
+                }}
+              >
+                Name
+              </label>
+              <input type="text" placeholder="Alex Ward" style={inputStyle} />
             </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '9px' }}>
-              <label style={{ fontWeight: 'bold', fontSize: '12px' }}>Email Address</label>
-              <input type="email" placeholder="alex@mail.com" style={{ padding: '18px', borderRadius: '8px', border: '1px solid #cfcfcf', outlineColor: '#D87D4A' }} />
+            <div className="input-group">
+              <label
+                style={{
+                  display: "block",
+                  fontWeight: "bold",
+                  fontSize: "12px",
+                  marginBottom: "9px",
+                }}
+              >
+                Email Address
+              </label>
+              <input
+                type="email"
+                placeholder="alex@mail.com"
+                style={inputStyle}
+              />
+            </div>
+            <div className="input-group">
+              <label
+                style={{
+                  display: "block",
+                  fontWeight: "bold",
+                  fontSize: "12px",
+                  marginBottom: "9px",
+                }}
+              >
+                Phone Number
+              </label>
+              <input
+                type="text"
+                placeholder="+1 202-555-0136"
+                style={inputStyle}
+              />
             </div>
           </div>
 
-          <h3 style={{ color: '#D87D4A', fontSize: '13px', marginBottom: '16px', letterSpacing: '1px' }}>SHIPPING INFO</h3>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '9px', marginBottom: '16px' }}>
-            <label style={{ fontWeight: 'bold', fontSize: '12px' }}>Address</label>
-            <input type="text" placeholder="1137 Williams Avenue" style={{ padding: '18px', borderRadius: '8px', border: '1px solid #cfcfcf', width: '100%', outlineColor: '#D87D4A' }} />
+          {/* Shipping Info */}
+          <h3
+            style={{
+              color: "#D87D4A",
+              fontSize: "13px",
+              marginBottom: "16px",
+              letterSpacing: "1px",
+            }}
+          >
+            SHIPPING INFO
+          </h3>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "1fr 1fr",
+              gap: "24px",
+              marginBottom: "61px",
+            }}
+          >
+            <div style={{ gridColumn: "span 2" }}>
+              <label
+                style={{
+                  display: "block",
+                  fontWeight: "bold",
+                  fontSize: "12px",
+                  marginBottom: "9px",
+                }}
+              >
+                Your Address
+              </label>
+              <input
+                type="text"
+                placeholder="1137 Williams Avenue"
+                style={inputStyle}
+              />
+            </div>
+            <div>
+              <label
+                style={{
+                  display: "block",
+                  fontWeight: "bold",
+                  fontSize: "12px",
+                  marginBottom: "9px",
+                }}
+              >
+                ZIP Code
+              </label>
+              <input type="text" placeholder="10001" style={inputStyle} />
+            </div>
+            <div>
+              <label
+                style={{
+                  display: "block",
+                  fontWeight: "bold",
+                  fontSize: "12px",
+                  marginBottom: "9px",
+                }}
+              >
+                City
+              </label>
+              <input type="text" placeholder="New York" style={inputStyle} />
+            </div>
+            <div>
+              <label
+                style={{
+                  display: "block",
+                  fontWeight: "bold",
+                  fontSize: "12px",
+                  marginBottom: "9px",
+                }}
+              >
+                Country
+              </label>
+              <input
+                type="text"
+                placeholder="United States"
+                style={inputStyle}
+              />
+            </div>
           </div>
-        </section>
 
-        <section style={{ background: 'white', padding: '32px', borderRadius: '8px' }}>
-          <h3 style={{ marginBottom: '32px', fontSize: '18px', letterSpacing: '1.3px' }}>SUMMARY</h3>
-          
-          <div id="cart-items" style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            {cart.length > 0 ? (
-              cart.map(item => (
-                <div key={item.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
-                    <img src={item.image} width="64" style={{ borderRadius: '8px' }} alt={item.name} />
-                    <div>
-                      <p style={{ margin: 0, fontWeight: 'bold' }}>{item.name.split(' ').slice(0, -1).join(' ')}</p>
-                      <p style={{ margin: 0, opacity: 0.5 }}>$ {item.price.toLocaleString()}</p>
-                    </div>
-                  </div>
-                  <div style={{ opacity: 0.5, fontWeight: 'bold' }}>x{item.quantity}</div>
+          {/* Payment Details */}
+          <h3
+            style={{
+              color: "#D87D4A",
+              fontSize: "13px",
+              marginBottom: "16px",
+              letterSpacing: "1px",
+            }}
+          >
+            PAYMENT DETAILS
+          </h3>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "1fr 1fr",
+              gap: "24px",
+            }}
+          >
+            <p style={{ fontWeight: "bold", fontSize: "12px" }}>
+              Payment Method
+            </p>
+            <div
+              style={{ display: "flex", flexDirection: "column", gap: "16px" }}
+            >
+              <label style={radioContainerStyle}>
+                <input
+                  type="radio"
+                  name="payment"
+                  style={radioStyle}
+                  defaultChecked
+                />
+                e-Money
+              </label>
+              <label style={radioContainerStyle}>
+                <input type="radio" name="payment" style={radioStyle} />
+                Cash on Delivery
+              </label>
+            </div>
+          </div>
+        </div>
+
+        {/* Right Side: Summary */}
+        <div
+          className="summary-container"
+          style={{
+            backgroundColor: "#fff",
+            padding: "32px",
+            borderRadius: "8px",
+          }}
+        >
+          <h3
+            style={{
+              fontSize: "18px",
+              marginBottom: "31px",
+              letterSpacing: "1.3px",
+            }}
+          >
+            SUMMARY
+          </h3>
+          <div style={{ marginBottom: "32px" }}>
+            {cart.map((item) => (
+              <div
+                key={item.id}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  marginBottom: "24px",
+                }}
+              >
+                <img
+                  src={item.image}
+                  alt={item.name}
+                  style={{
+                    width: "64px",
+                    height: "64px",
+                    borderRadius: "8px",
+                    marginRight: "16px",
+                  }}
+                />
+                <div style={{ flex: 1 }}>
+                  <p style={{ fontWeight: "bold", fontSize: "15px" }}>
+                    {item.name.split(" ")[0]}
+                  </p>
+                  <p style={{ opacity: 0.5, fontSize: "14px" }}>
+                    $ {item.price.toLocaleString()}
+                  </p>
                 </div>
-              ))
-            ) : (
-              <p style={{ opacity: 0.5 }}>Your cart is empty</p>
-            )}
+                <p style={{ opacity: 0.5, fontWeight: "bold" }}>
+                  x{item.quantity}
+                </p>
+              </div>
+            ))}
           </div>
 
-          <div style={{ marginTop: '32px', display: 'grid', gap: '8px' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-              <p style={{ opacity: 0.5, margin: 0 }}>TOTAL</p>
-              <p style={{ fontWeight: 'bold', margin: 0 }}>$ {totalAmount.toLocaleString()}</p>
-            </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-              <p style={{ opacity: 0.5, margin: 0 }}>SHIPPING</p>
-              <p style={{ fontWeight: 'bold', margin: 0 }}>$ {shipping}</p>
-            </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '16px' }}>
-              <p style={{ opacity: 0.5, margin: 0 }}>GRAND TOTAL</p>
-              <p style={{ color: '#D87D4A', fontWeight: 'bold', margin: 0 }}>$ {grandTotal.toLocaleString()}</p>
-            </div>
+          <div style={summaryRowStyle}>
+            <p style={{ opacity: 0.5 }}>TOTAL</p>
+            <p style={{ fontWeight: "bold", fontSize: "18px" }}>
+              $ {totalPrice.toLocaleString()}
+            </p>
           </div>
-          
-          <button 
-            className="btn-orange" 
-            style={{ width: '100%', marginTop: '32px' }}
-            disabled={cart.length === 0}
-            onClick={() => alert('Order Placed!')}
+          <div style={summaryRowStyle}>
+            <p style={{ opacity: 0.5 }}>SHIPPING</p>
+            <p style={{ fontWeight: "bold", fontSize: "18px" }}>$ {shipping}</p>
+          </div>
+          <div style={summaryRowStyle}>
+            <p style={{ opacity: 0.5 }}>VAT (INCLUDED)</p>
+            <p style={{ fontWeight: "bold", fontSize: "18px" }}>
+              $ {vat.toLocaleString()}
+            </p>
+          </div>
+          <div
+            style={{ ...summaryRowStyle, marginTop: "24px", marginBottom: "0" }}
+          >
+            <p style={{ opacity: 0.5 }}>GRAND TOTAL</p>
+            <p
+              style={{ fontWeight: "bold", fontSize: "18px", color: "#D87D4A" }}
+            >
+              $ {grandTotal.toLocaleString()}
+            </p>
+          </div>
+
+          <button
+            className="btn-orange"
+            style={{ width: "100%", marginTop: "32px" }}
           >
             CONTINUE & PAY
           </button>
-        </section>
-      </main>
-    </div>
+        </div>
+      </div>
+    </main>
   );
+};
+
+/* Internal Styles for cleaner code */
+const inputStyle = {
+  width: "100%",
+  padding: "18px 24px",
+  borderRadius: "8px",
+  border: "1px solid #cfcfcf",
+  fontFamily: "Manrope, sans-serif",
+  fontWeight: "bold",
+  fontSize: "14px",
+  outline: "none",
+};
+
+const radioContainerStyle = {
+  display: "flex",
+  alignItems: "center",
+  padding: "18px 24px",
+  border: "1px solid #cfcfcf",
+  borderRadius: "8px",
+  fontWeight: "bold",
+  fontSize: "14px",
+  cursor: "pointer",
+};
+
+const radioStyle = {
+  marginRight: "16px",
+  accentColor: "#D87D4A",
+};
+
+const summaryRowStyle = {
+  display: "flex",
+  justifyContent: "space-between",
+  marginBottom: "8px",
+  fontSize: "15px",
 };
 
 export default Checkout;

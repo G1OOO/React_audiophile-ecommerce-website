@@ -1,0 +1,438 @@
+[
+  {
+    "id": 1,
+    "slug": "yx1-earphones",
+    "name": "YX1 Wireless Earphones",
+    "image": {
+      "mobile": "/assets/product-yx1-earphones/mobile/image-product.jpg",
+      "tablet": "/assets/product-yx1-earphones/tablet/image-product.jpg",
+      "desktop": "/assets/product-yx1-earphones/desktop/image-product.jpg"
+    },
+    "category": "earphones",
+    "categoryImage": {
+      "mobile": "/assets/product-yx1-earphones/mobile/image-category-page-preview.jpg",
+      "tablet": "/assets/product-yx1-earphones/tablet/image-category-page-preview.jpg",
+      "desktop": "/assets/product-yx1-earphones/desktop/image-category-page-preview.jpg"
+    },
+    "new": true,
+    "price": 599,
+    "description": "Tailor your listening experience with bespoke dynamic drivers from the new YX1 Wireless Earphones. Enjoy incredible high-fidelity sound even in noisy environments with its active noise cancellation feature.",
+    "features": "Experience unrivalled sound quality with innovative multi-layer driver technology. The YX1 delivers a powerful, full-bodied sound with deep bass and crystal clear highs.\n\nCombined with a 20-hour battery life and fast charging, these earphones are perfect for long commutes and workouts. The ergonomic design ensures a comfortable fit for all-day wear.",
+    "includes": [
+      { "quantity": 2, "item": "Earphone unit" },
+      { "quantity": 6, "item": "Multi-size ear tips" },
+      { "quantity": 1, "item": "User guide" },
+      { "quantity": 1, "item": "USB-C charging cable" },
+      { "quantity": 1, "item": "Travel pouch" }
+    ],
+    "gallery": {
+      "first": {
+        "mobile": "/assets/product-yx1-earphones/mobile/image-gallery-1.jpg",
+        "tablet": "/assets/product-yx1-earphones/tablet/image-gallery-1.jpg",
+        "desktop": "/assets/product-yx1-earphones/desktop/image-gallery-1.jpg"
+      },
+      "second": {
+        "mobile": "/assets/product-yx1-earphones/mobile/image-gallery-2.jpg",
+        "tablet": "/assets/product-yx1-earphones/tablet/image-gallery-2.jpg",
+        "desktop": "/assets/product-yx1-earphones/desktop/image-gallery-2.jpg"
+      },
+      "third": {
+        "mobile": "/assets/product-yx1-earphones/mobile/image-gallery-3.jpg",
+        "tablet": "/assets/product-yx1-earphones/tablet/image-gallery-3.jpg",
+        "desktop": "/assets/product-yx1-earphones/desktop/image-gallery-3.jpg"
+      }
+    },
+    "others": [
+      {
+        "slug": "xx99-mark-one-headphones",
+        "name": "XX99 Mark I",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx99-mark-one-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx99-mark-one-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx99-mark-one-headphones.jpg"
+        }
+      },
+      {
+        "slug": "xx59-headphones",
+        "name": "XX59",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx59-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx59-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx59-headphones.jpg"
+        }
+      },
+      {
+        "slug": "zx9-speaker",
+        "name": "ZX9 Speaker",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-zx9-speaker.jpg",
+          "tablet": "/assets/shared/tablet/image-zx9-speaker.jpg",
+          "desktop": "/assets/shared/desktop/image-zx9-speaker.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "xx59-headphones",
+    "name": "XX59 Headphones",
+    "image": {
+      "mobile": "/assets/product-xx59-headphones/mobile/image-product.jpg",
+      "tablet": "/assets/product-xx59-headphones/tablet/image-product.jpg",
+      "desktop": "/assets/product-xx59-headphones/desktop/image-product.jpg"
+    },
+    "category": "headphones",
+    "categoryImage": {
+      "mobile": "/assets/product-xx59-headphones/mobile/image-category-page-preview.jpg",
+      "tablet": "/assets/product-xx59-headphones/tablet/image-category-page-preview.jpg",
+      "desktop": "/assets/product-xx59-headphones/desktop/image-category-page-preview.jpg"
+    },
+    "new": false,
+    "price": 899,
+    "description": "Enjoy your audio almost anywhere and customize it to your specific tastes with the XX59 headphones. The stylish yet durable versatile wireless headset is a brilliant companion at home or on the move.",
+    "features": "These headphones have been crafted from high-quality materials to ensure that you can enjoy your favorite music for years to come.\n\nLightweight and adjustable, they feature soft breathable ear cushions for a comfortable fit during long listening sessions. The high-capacity battery provides up to 30 hours of playback on a single charge.",
+    "includes": [
+      { "quantity": 1, "item": "Headphone unit" },
+      { "quantity": 2, "item": "Replacement ear cushions" },
+      { "quantity": 1, "item": "User guide" },
+      { "quantity": 1, "item": "3.5mm 5m audio cable" }
+    ],
+    "gallery": {
+      "first": {
+        "mobile": "/assets/product-xx59-headphones/mobile/image-gallery-1.jpg",
+        "tablet": "/assets/product-xx59-headphones/tablet/image-gallery-1.jpg",
+        "desktop": "/assets/product-xx59-headphones/desktop/image-gallery-1.jpg"
+      },
+      "second": {
+        "mobile": "/assets/product-xx59-headphones/mobile/image-gallery-2.jpg",
+        "tablet": "/assets/product-xx59-headphones/tablet/image-gallery-2.jpg",
+        "desktop": "/assets/product-xx59-headphones/desktop/image-gallery-2.jpg"
+      },
+      "third": {
+        "mobile": "/assets/product-xx59-headphones/mobile/image-gallery-3.jpg",
+        "tablet": "/assets/product-xx59-headphones/tablet/image-gallery-3.jpg",
+        "desktop": "/assets/product-xx59-headphones/desktop/image-gallery-3.jpg"
+      }
+    },
+    "others": [
+      {
+        "slug": "xx99-mark-two-headphones",
+        "name": "XX99 Mark II",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx99-mark-two-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx99-mark-two-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx99-mark-two-headphones.jpg"
+        }
+      },
+      {
+        "slug": "xx99-mark-one-headphones",
+        "name": "XX99 Mark I",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx99-mark-one-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx99-mark-one-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx99-mark-one-headphones.jpg"
+        }
+      },
+      {
+        "slug": "zx9-speaker",
+        "name": "ZX9 Speaker",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-zx9-speaker.jpg",
+          "tablet": "/assets/shared/tablet/image-zx9-speaker.jpg",
+          "desktop": "/assets/shared/desktop/image-zx9-speaker.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "xx99-mark-one-headphones",
+    "name": "XX99 Mark I Headphones",
+    "image": {
+      "mobile": "/assets/product-xx99-mark-one-headphones/mobile/image-product.jpg",
+      "tablet": "/assets/product-xx99-mark-one-headphones/tablet/image-product.jpg",
+      "desktop": "/assets/product-xx99-mark-one-headphones/desktop/image-product.jpg"
+    },
+    "category": "headphones",
+    "categoryImage": {
+      "mobile": "/assets/product-xx99-mark-one-headphones/mobile/image-category-page-preview.jpg",
+      "tablet": "/assets/product-xx99-mark-one-headphones/tablet/image-category-page-preview.jpg",
+      "desktop": "/assets/product-xx99-mark-one-headphones/desktop/image-category-page-preview.jpg"
+    },
+    "new": false,
+    "price": 1750,
+    "description": "As the gold standard for fidelity, the classic XX99 Mark I offers detailed and accurate audio reproduction for audiophiles, mixing engineers, and guitarists alike.",
+    "features": "As the first headphones ever released by Audiophile, the XX99 Mark I established our reputation for high-quality audio products.\n\nThe XX99 Mark I are designed for comfort and precision. The open-back design allows for a natural soundstage, while the high-quality drivers ensure accurate sound across the entire frequency range.",
+    "includes": [
+      { "quantity": 1, "item": "Headphone unit" },
+      { "quantity": 2, "item": "Replacement ear cushions" },
+      { "quantity": 1, "item": "User guide" },
+      { "quantity": 1, "item": "3.5mm 5m audio cable" }
+    ],
+    "gallery": {
+      "first": {
+        "mobile": "/assets/product-xx99-mark-one-headphones/mobile/image-gallery-1.jpg",
+        "tablet": "/assets/product-xx99-mark-one-headphones/tablet/image-gallery-1.jpg",
+        "desktop": "/assets/product-xx99-mark-one-headphones/desktop/image-gallery-1.jpg"
+      },
+      "second": {
+        "mobile": "/assets/product-xx99-mark-one-headphones/mobile/image-gallery-2.jpg",
+        "tablet": "/assets/product-xx99-mark-one-headphones/tablet/image-gallery-2.jpg",
+        "desktop": "/assets/product-xx99-mark-one-headphones/desktop/image-gallery-2.jpg"
+      },
+      "third": {
+        "mobile": "/assets/product-xx99-mark-one-headphones/mobile/image-gallery-3.jpg",
+        "tablet": "/assets/product-xx99-mark-one-headphones/tablet/image-gallery-3.jpg",
+        "desktop": "/assets/product-xx99-mark-one-headphones/desktop/image-gallery-3.jpg"
+      }
+    },
+    "others": [
+      {
+        "slug": "xx99-mark-two-headphones",
+        "name": "XX99 Mark II",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx99-mark-two-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx99-mark-two-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx99-mark-two-headphones.jpg"
+        }
+      },
+      {
+        "slug": "xx59-headphones",
+        "name": "XX59",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx59-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx59-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx59-headphones.jpg"
+        }
+      },
+      {
+        "slug": "zx9-speaker",
+        "name": "ZX9 Speaker",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-zx9-speaker.jpg",
+          "tablet": "/assets/shared/tablet/image-zx9-speaker.jpg",
+          "desktop": "/assets/shared/desktop/image-zx9-speaker.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "xx99-mark-two-headphones",
+    "name": "XX99 Mark II Headphones",
+    "image": {
+      "mobile": "/assets/product-xx99-mark-two-headphones/mobile/image-product.jpg",
+      "tablet": "/assets/product-xx99-mark-two-headphones/tablet/image-product.jpg",
+      "desktop": "/assets/product-xx99-mark-two-headphones/desktop/image-product.jpg"
+    },
+    "category": "headphones",
+    "categoryImage": {
+      "mobile": "/assets/product-xx99-mark-two-headphones/mobile/image-category-page-preview.jpg",
+      "tablet": "/assets/product-xx99-mark-two-headphones/tablet/image-category-page-preview.jpg",
+      "desktop": "/assets/product-xx99-mark-two-headphones/desktop/image-category-page-preview.jpg"
+    },
+    "new": true,
+    "price": 2999,
+    "description": "The new XX99 Mark II headphones is the pinnacle of pristine audio. It redefines your premium headphone experience by reproducing the balanced depth and precision of studio-quality sound.",
+    "features": "Featuring a genuine leather head strap and premium earcups, these headphones deliver superior comfort for those who like to enjoy uninterrupted listening.\n\nThe XX99 Mark II features custom-built 40mm drivers that provide an incredibly detailed soundstage with crisp highs and rich, low-frequency response.",
+    "includes": [
+      { "quantity": 1, "item": "Headphone unit" },
+      { "quantity": 2, "item": "Replacement ear cushions" },
+      { "quantity": 1, "item": "User guide" },
+      { "quantity": 1, "item": "3.5mm 5m audio cable" },
+      { "quantity": 1, "item": "Travel bag" }
+    ],
+    "gallery": {
+      "first": {
+        "mobile": "/assets/product-xx99-mark-two-headphones/mobile/image-gallery-1.jpg",
+        "tablet": "/assets/product-xx99-mark-two-headphones/tablet/image-gallery-1.jpg",
+        "desktop": "/assets/product-xx99-mark-two-headphones/desktop/image-gallery-1.jpg"
+      },
+      "second": {
+        "mobile": "/assets/product-xx99-mark-two-headphones/mobile/image-gallery-2.jpg",
+        "tablet": "/assets/product-xx99-mark-two-headphones/tablet/image-gallery-2.jpg",
+        "desktop": "/assets/product-xx99-mark-two-headphones/desktop/image-gallery-2.jpg"
+      },
+      "third": {
+        "mobile": "/assets/product-xx99-mark-two-headphones/mobile/image-gallery-3.jpg",
+        "tablet": "/assets/product-xx99-mark-two-headphones/tablet/image-gallery-3.jpg",
+        "desktop": "/assets/product-xx99-mark-two-headphones/desktop/image-gallery-3.jpg"
+      }
+    },
+    "others": [
+      {
+        "slug": "xx99-mark-one-headphones",
+        "name": "XX99 Mark I",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx99-mark-one-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx99-mark-one-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx99-mark-one-headphones.jpg"
+        }
+      },
+      {
+        "slug": "xx59-headphones",
+        "name": "XX59",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx59-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx59-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx59-headphones.jpg"
+        }
+      },
+      {
+        "slug": "zx9-speaker",
+        "name": "ZX9 Speaker",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-zx9-speaker.jpg",
+          "tablet": "/assets/shared/tablet/image-zx9-speaker.jpg",
+          "desktop": "/assets/shared/desktop/image-zx9-speaker.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "zx7-speaker",
+    "name": "ZX7 Speaker",
+    "image": {
+      "mobile": "/assets/product-zx7-speaker/mobile/image-product.jpg",
+      "tablet": "/assets/product-zx7-speaker/tablet/image-product.jpg",
+      "desktop": "/assets/product-zx7-speaker/desktop/image-product.jpg"
+    },
+    "category": "speakers",
+    "categoryImage": {
+      "mobile": "/assets/product-zx7-speaker/mobile/image-category-page-preview.jpg",
+      "tablet": "/assets/product-zx7-speaker/tablet/image-category-page-preview.jpg",
+      "desktop": "/assets/product-zx7-speaker/desktop/image-category-page-preview.jpg"
+    },
+    "new": false,
+    "price": 3500,
+    "description": "Stream high quality sound wirelessly with minimal to no loss. The ZX7 speaker uses high-end components but kept a simplistic design to deliver a premium experience.",
+    "features": "The ZX7 is designed for those who appreciate fine detail. It delivers a rich, textured sound that brings your favorite music to life.\n\nBuilt with high-quality components, the ZX7 is as durable as it is beautiful. The wooden finish provides a warm, natural aesthetic that fits perfectly in any home.",
+    "includes": [
+      { "quantity": 2, "item": "Speaker unit" },
+      { "quantity": 2, "item": "Speaker cloth grille" },
+      { "quantity": 1, "item": "User guide" },
+      { "quantity": 1, "item": "3.5mm 5m audio cable" },
+      { "quantity": 1, "item": "7.5m optical cable" }
+    ],
+    "gallery": {
+      "first": {
+        "mobile": "/assets/product-zx7-speaker/mobile/image-gallery-1.jpg",
+        "tablet": "/assets/product-zx7-speaker/tablet/image-gallery-1.jpg",
+        "desktop": "/assets/product-zx7-speaker/desktop/image-gallery-1.jpg"
+      },
+      "second": {
+        "mobile": "/assets/product-zx7-speaker/mobile/image-gallery-2.jpg",
+        "tablet": "/assets/product-zx7-speaker/tablet/image-gallery-2.jpg",
+        "desktop": "/assets/product-zx7-speaker/desktop/image-gallery-2.jpg"
+      },
+      "third": {
+        "mobile": "/assets/product-zx7-speaker/mobile/image-gallery-3.jpg",
+        "tablet": "/assets/product-zx7-speaker/tablet/image-gallery-3.jpg",
+        "desktop": "/assets/product-zx7-speaker/desktop/image-gallery-3.jpg"
+      }
+    },
+    "others": [
+      {
+        "slug": "zx9-speaker",
+        "name": "ZX9 Speaker",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-zx9-speaker.jpg",
+          "tablet": "/assets/shared/tablet/image-zx9-speaker.jpg",
+          "desktop": "/assets/shared/desktop/image-zx9-speaker.jpg"
+        }
+      },
+      {
+        "slug": "xx99-mark-one-headphones",
+        "name": "XX99 Mark I",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx99-mark-one-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx99-mark-one-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx99-mark-one-headphones.jpg"
+        }
+      },
+      {
+        "slug": "xx59-headphones",
+        "name": "XX59",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx59-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx59-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx59-headphones.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "zx9-speaker",
+    "name": "ZX9 Speaker",
+    "image": {
+      "mobile": "/assets/product-zx9-speaker/mobile/image-product.jpg",
+      "tablet": "/assets/product-zx9-speaker/tablet/image-product.jpg",
+      "desktop": "/assets/product-zx9-speaker/desktop/image-product.jpg"
+    },
+    "category": "speakers",
+    "categoryImage": {
+      "mobile": "/assets/product-zx9-speaker/mobile/image-category-page-preview.jpg",
+      "tablet": "/assets/product-zx9-speaker/tablet/image-category-page-preview.jpg",
+      "desktop": "/assets/product-zx9-speaker/desktop/image-category-page-preview.jpg"
+    },
+    "new": true,
+    "price": 4500,
+    "description": "Upgrade your sound system with the all new ZX9 active speaker. It’s a bookshelf speaker system that offers truly wireless connectivity -- creating new possibilities for more pleasing and practical audio setups.",
+    "features": "Connect via Bluetooth or optical connection and enjoy high-fidelity sound. The ZX9 is designed to provide room-filling sound without the clutter of cables.\n\nFeaturing 100W of power, the ZX9 delivers clear, distortion-free audio even at high volumes. Its modern design and compact size make it a great addition to any room.",
+    "includes": [
+      { "quantity": 2, "item": "Speaker unit" },
+      { "quantity": 2, "item": "Speaker cloth grille" },
+      { "quantity": 1, "item": "User guide" },
+      { "quantity": 1, "item": "3.5mm 5m audio cable" },
+      { "quantity": 1, "item": "10m optical cable" }
+    ],
+    "gallery": {
+      "first": {
+        "mobile": "/assets/product-zx9-speaker/mobile/image-gallery-1.jpg",
+        "tablet": "/assets/product-zx9-speaker/tablet/image-gallery-1.jpg",
+        "desktop": "/assets/product-zx9-speaker/desktop/image-gallery-1.jpg"
+      },
+      "second": {
+        "mobile": "/assets/product-zx9-speaker/mobile/image-gallery-2.jpg",
+        "tablet": "/assets/product-zx9-speaker/tablet/image-gallery-2.jpg",
+        "desktop": "/assets/product-zx9-speaker/desktop/image-gallery-2.jpg"
+      },
+      "third": {
+        "mobile": "/assets/product-zx9-speaker/mobile/image-gallery-3.jpg",
+        "tablet": "/assets/product-zx9-speaker/tablet/image-gallery-3.jpg",
+        "desktop": "/assets/product-zx9-speaker/desktop/image-gallery-3.jpg"
+      }
+    },
+    "others": [
+      {
+        "slug": "zx7-speaker",
+        "name": "ZX7 Speaker",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-zx7-speaker.jpg",
+          "tablet": "/assets/shared/tablet/image-zx7-speaker.jpg",
+          "desktop": "/assets/shared/desktop/image-zx7-speaker.jpg"
+        }
+      },
+      {
+        "slug": "xx99-mark-one-headphones",
+        "name": "XX99 Mark I",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx99-mark-one-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx99-mark-one-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx99-mark-one-headphones.jpg"
+        }
+      },
+      {
+        "slug": "xx59-headphones",
+        "name": "XX59",
+        "image": {
+          "mobile": "/assets/shared/mobile/image-xx59-headphones.jpg",
+          "tablet": "/assets/shared/tablet/image-xx59-headphones.jpg",
+          "desktop": "/assets/shared/desktop/image-xx59-headphones.jpg"
+        }
+      }
+    ]
+  }
+]

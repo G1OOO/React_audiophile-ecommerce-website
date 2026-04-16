@@ -1,4 +1,4 @@
-import { useOutletContext, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 interface CartItem {
   id: number;
@@ -8,8 +8,11 @@ interface CartItem {
   quantity: number;
 }
 
-const Checkout = () => {
-  const [cart] = useOutletContext<[CartItem[]]>();
+interface CheckoutProps {
+  cart: CartItem[];
+}
+
+const Checkout = ({ cart }: CheckoutProps) => {
   const navigate = useNavigate();
 
   const totalPrice = cart.reduce(
@@ -45,7 +48,6 @@ const Checkout = () => {
           alignItems: "start",
         }}
       >
-        {/* Left Side: Checkout Form */}
         <div
           className="form-container"
           style={{
@@ -64,7 +66,6 @@ const Checkout = () => {
             CHECKOUT
           </h1>
 
-          {/* Billing Details */}
           <h3
             style={{
               color: "#D87D4A",
@@ -83,47 +84,20 @@ const Checkout = () => {
               marginBottom: "53px",
             }}
           >
-            <div className="input-group">
-              <label
-                style={{
-                  display: "block",
-                  fontWeight: "bold",
-                  fontSize: "12px",
-                  marginBottom: "9px",
-                }}
-              >
-                Name
-              </label>
+            <div>
+              <label style={labelStyle}>Name</label>
               <input type="text" placeholder="Alex Ward" style={inputStyle} />
             </div>
-            <div className="input-group">
-              <label
-                style={{
-                  display: "block",
-                  fontWeight: "bold",
-                  fontSize: "12px",
-                  marginBottom: "9px",
-                }}
-              >
-                Email Address
-              </label>
+            <div>
+              <label style={labelStyle}>Email Address</label>
               <input
                 type="email"
                 placeholder="alex@mail.com"
                 style={inputStyle}
               />
             </div>
-            <div className="input-group">
-              <label
-                style={{
-                  display: "block",
-                  fontWeight: "bold",
-                  fontSize: "12px",
-                  marginBottom: "9px",
-                }}
-              >
-                Phone Number
-              </label>
+            <div>
+              <label style={labelStyle}>Phone Number</label>
               <input
                 type="text"
                 placeholder="+1 202-555-0136"
@@ -132,7 +106,6 @@ const Checkout = () => {
             </div>
           </div>
 
-          {/* Shipping Info */}
           <h3
             style={{
               color: "#D87D4A",
@@ -152,16 +125,7 @@ const Checkout = () => {
             }}
           >
             <div style={{ gridColumn: "span 2" }}>
-              <label
-                style={{
-                  display: "block",
-                  fontWeight: "bold",
-                  fontSize: "12px",
-                  marginBottom: "9px",
-                }}
-              >
-                Your Address
-              </label>
+              <label style={labelStyle}>Your Address</label>
               <input
                 type="text"
                 placeholder="1137 Williams Avenue"
@@ -169,42 +133,15 @@ const Checkout = () => {
               />
             </div>
             <div>
-              <label
-                style={{
-                  display: "block",
-                  fontWeight: "bold",
-                  fontSize: "12px",
-                  marginBottom: "9px",
-                }}
-              >
-                ZIP Code
-              </label>
+              <label style={labelStyle}>ZIP Code</label>
               <input type="text" placeholder="10001" style={inputStyle} />
             </div>
             <div>
-              <label
-                style={{
-                  display: "block",
-                  fontWeight: "bold",
-                  fontSize: "12px",
-                  marginBottom: "9px",
-                }}
-              >
-                City
-              </label>
+              <label style={labelStyle}>City</label>
               <input type="text" placeholder="New York" style={inputStyle} />
             </div>
             <div>
-              <label
-                style={{
-                  display: "block",
-                  fontWeight: "bold",
-                  fontSize: "12px",
-                  marginBottom: "9px",
-                }}
-              >
-                Country
-              </label>
+              <label style={labelStyle}>Country</label>
               <input
                 type="text"
                 placeholder="United States"
@@ -213,7 +150,6 @@ const Checkout = () => {
             </div>
           </div>
 
-          {/* Payment Details */}
           <h3
             style={{
               color: "#D87D4A",
@@ -254,7 +190,6 @@ const Checkout = () => {
           </div>
         </div>
 
-        {/* Right Side: Summary */}
         <div
           className="summary-container"
           style={{
@@ -284,7 +219,6 @@ const Checkout = () => {
               >
                 <img
                   src={item.image}
-                  alt={item.name}
                   style={{
                     width: "64px",
                     height: "64px",
@@ -323,9 +257,7 @@ const Checkout = () => {
               $ {vat.toLocaleString()}
             </p>
           </div>
-          <div
-            style={{ ...summaryRowStyle, marginTop: "24px", marginBottom: "0" }}
-          >
+          <div style={{ ...summaryRowStyle, marginTop: "24px" }}>
             <p style={{ opacity: 0.5 }}>GRAND TOTAL</p>
             <p
               style={{ fontWeight: "bold", fontSize: "18px", color: "#D87D4A" }}
@@ -346,7 +278,12 @@ const Checkout = () => {
   );
 };
 
-/* Internal Styles for cleaner code */
+const labelStyle = {
+  display: "block",
+  fontWeight: "bold",
+  fontSize: "12px",
+  marginBottom: "9px",
+};
 const inputStyle = {
   width: "100%",
   padding: "18px 24px",
@@ -357,7 +294,6 @@ const inputStyle = {
   fontSize: "14px",
   outline: "none",
 };
-
 const radioContainerStyle = {
   display: "flex",
   alignItems: "center",
@@ -368,12 +304,7 @@ const radioContainerStyle = {
   fontSize: "14px",
   cursor: "pointer",
 };
-
-const radioStyle = {
-  marginRight: "16px",
-  accentColor: "#D87D4A",
-};
-
+const radioStyle = { marginRight: "16px", accentColor: "#D87D4A" };
 const summaryRowStyle = {
   display: "flex",
   justifyContent: "space-between",
